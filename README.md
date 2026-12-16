@@ -60,7 +60,7 @@
 <h3 align="center">💻 Project Processing</h3>
 
 <p align="center">
-  <a href="https://github.com/swyp11/swyp-backend">
+  <a href="https://github.com/DaejeonIssue/daejeon-issue-frontend">
     <img src="https://img.shields.io/badge/-%20Project ~ ing-green?style=for-the-badge" alt="Project Link">
   </a>
 </p>
